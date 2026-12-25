@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cals Boutique, Custom Gifts &amp; Crafts</title>
+  <meta name="description" content="Handcrafted personalized gifts from Cals Boutique: laser-engraved tumblers, custom printed mugs, keepsake ornaments, and everyday accessories made to order in small batches.">
+  <meta name="theme-color" content="#141110">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23C77D65'/%3E%3Cpath d='M9 23c0-7.5 4.5-12 14-13-1 8.5-5.5 13-14 13z' fill='%23141110'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ ANNOUNCEMENT BAR ============ -->
+  <div class="announce" role="region" aria-label="Announcement">
+    <p>✨ Free shipping on personalized orders over $65 • Handcrafted with love in small batches</p>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a href="#home" class="brand" aria-label="Cals Boutique, back to top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 19 5c0 9-5 14-14 14z"/><path d="M5 19l8-8"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Cals Boutique</span>
+          <span class="brand-sub">Custom Gifts &amp; Crafts</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#custom">Custom Orders</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-btn" id="cartBtn" type="button" aria-label="Open cart, 0 items" data-cart-open>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.1 11.2a1.5 1.5 0 0 1-1.5 1.3H7.6a1.5 1.5 0 0 1-1.5-1.3L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#custom">Custom Orders</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <p class="mm-foot">
+      <a href="mailto:hello@calsboutique.com">hello@calsboutique.com</a><br>
+      Mon–Fri 9:00 AM – 6:00 PM · Sat 10:00 AM – 4:00 PM
+    </p>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero-media media">
+        <div class="ph" aria-hidden="true">
+          <span class="ph-kicker">Photo coming soon</span>
+          <span class="ph-name">Cals Boutique studio</span>
+        </div>
+        <img data-photo src="images/hero.jpg" alt="Personalized gifts arranged on a warm linen table" fetchpriority="high">
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="dust" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <p class="eyebrow eyebrow-light">Cals Boutique · Custom Gifts &amp; Crafts</p>
+        <h1 class="hero-title" id="heroTitle">
+          <span class="line"><span class="line-in">Handcrafted With Heart,</span></span>
+          <span class="line"><span class="line-in"><em>Made Just For You</em></span></span>
+        </h1>
+        <p class="hero-lede">Discover bespoke laser-engraved tumblers, custom printed mugs, keepsake ornaments, and everyday accessories thoughtfully personalized to celebrate life's sweetest moments.</p>
+
+        <div class="hero-ctas">
+          <a class="btn btn-solid magnetic" href="#shop">Shop Collection</a>
+          <a class="btn btn-ghost magnetic" href="#custom">Request Custom Order</a>
+        </div>
+
+        <ul class="hero-points">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3.3M12 18.2v3.3M2.5 12h3.3M18.2 12h3.3"/></svg>
+            Precision Laser Engraving
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2c3.6 4.6 5.6 7.7 5.6 10.6a5.6 5.6 0 0 1-11.2 0c0-2.9 2-6 5.6-10.6z"/></svg>
+            Vibrant UV &amp; DTF Printing
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="9" width="17" height="11.5" rx="1.5"/><path d="M12 9v11.5M3.5 13h17M12 9c-1.8-3.3-5.6-3.4-5.2-.6.2 1.4 2.3.6 5.2.6zM12 9c1.8-3.3 5.6-3.4 5.2-.6-.2 1.4-2.3.6-5.2.6z"/></svg>
+            Gift-Ready Packaging
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 2. CATEGORY STRIP ============ -->
+    <section class="section categories" aria-label="Shop by category">
+      <div class="wrap">
+        <div class="cat-grid" id="catGrid" data-reveal-stagger></div>
+
+        <div class="preorder" data-reveal>
+          <p class="preorder-text">
+            <span class="eyebrow eyebrow-terra">Holiday 2027 Pre-Orders:</span>
+            <span class="preorder-line">Personalize your keepsakes today</span>
+          </p>
+          <button class="btn btn-ghost btn-sm magnetic" type="button" data-cat-filter="Ornaments">Shop 2027 Ornaments</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. SHOP ============ -->
+    <section class="section shop" id="shop" aria-labelledby="shopTitle">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">The Shop</p>
+            <h2 class="h2" id="shopTitle">Shop Personalized <em>Favorites</em></h2>
+            <p class="lead">Every item is made to order in our studio with premium materials and meticulous attention to detail.</p>
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="Filter products"></div>
+        </header>
+
+        <div class="product-grid" id="productGrid" data-reveal-stagger></div>
+      </div>
+    </section>
+
+    <!-- ============ STUDIO BAND (parallax) ============ -->
+    <section class="band" aria-label="Studio care">
+      <div class="band-media">
+        <div class="ph" aria-hidden="true">
+          <span class="ph-kicker">Photo coming soon</span>
+          <span class="ph-name">Studio detail</span>
+        </div>
+        <img class="px" data-photo data-parallax src="images/studio-detail.jpg" alt="Hands wrapping a personalized gift in tissue paper at the studio bench">
+      </div>
+      <div class="wrap">
+        <div class="band-copy" data-reveal>
+          <p class="eyebrow">Small-Business Care</p>
+          <p class="band-quote">Every single piece is quality-checked by hand, tissue-wrapped, and packed safely so it arrives ready to gift straight out of the box.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. CUSTOM ORDERS ============ -->
+    <section class="section custom" id="custom" aria-labelledby="customTitle">
+      <div class="wrap custom-grid">
+        <div class="custom-copy">
+          <p class="eyebrow" data-reveal>Custom Orders</p>
+          <h2 class="h2" id="customTitle" data-reveal>Have a Special Idea? <em>Let's Craft It Together.</em></h2>
+          <p class="lead" data-reveal>Whether you're planning wedding favors, corporate appreciation gifts, teacher thank-yous, or a one-of-a-kind birthday keepsake, we love bringing custom visions to life.</p>
+
+          <div class="steps">
+            <div class="thread" aria-hidden="true"><span class="thread-base"></span><span class="thread-fill"></span></div>
+            <ol class="step-list" data-reveal-stagger>
+              <li class="step">
+                <span class="step-node" aria-hidden="true">01</span>
+                <h3 class="step-title">Share Your Vision</h3>
+                <p class="step-text">Tell us your item choice, colors, names, or theme.</p>
+              </li>
+              <li class="step">
+                <span class="step-node" aria-hidden="true">02</span>
+                <h3 class="step-title">Approve Your Mockup</h3>
+                <p class="step-text">We'll email a digital proof within 24–48 hours before crafting.</p>
+              </li>
+              <li class="step">
+                <span class="step-node" aria-hidden="true">03</span>
+                <h3 class="step-title">Handcrafted &amp; Shipped</h3>
+                <p class="step-text">Carefully engraved or printed, wrapped, and sent to your door.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="form-card" data-reveal>
+          <h3 class="form-title">Start your request</h3>
+          <form id="customForm" novalidate>
+            <div class="form-grid">
+              <label class="field">
+                <span class="label">Product type</span>
+                <select name="type" required>
+                  <option value="">Choose an item</option>
+                  <option>Personalized 11oz Coffee Mug</option>
+                  <option>Engraved Stainless Tumbler</option>
+                  <option>Acrylic Glitter Keychain</option>
+                  <option>Custom Fridge Magnet Set</option>
+                  <option>2027 Holiday Circle Ornament</option>
+                  <option>Custom DTF Graphic Hoodie</option>
+                  <option>Engraved Faux Leather Keychain</option>
+                  <option>Personalized Gift Tote</option>
+                  <option>Something else</option>
+                </select>
+              </label>
+              <label class="field">
+                <span class="label">Quantity</span>
+                <input name="quantity" type="number" min="1" max="500" step="1" value="1" required>
+              </label>
+            </div>
+            <label class="field">
+              <span class="label">Personalization text</span>
+              <textarea name="personalization" rows="3" placeholder="Names, dates, lettering, or a short quote"></textarea>
+            </label>
+            <label class="field">
+              <span class="label">Colors</span>
+              <input name="colors" type="text" placeholder="e.g. sage and cream, terracotta tassel">
+            </label>
+            <label class="field">
+              <span class="label">Email</span>
+              <input name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+            </label>
+            <button class="btn btn-solid btn-block magnetic" type="submit">Send Request by Email</button>
+            <p class="form-note">This opens an email to hello@calsboutique.com with your details filled in. Nothing is sent until you press send in your email app.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. OUR STORY (cream) ============ -->
+    <section class="section story" id="about" aria-labelledby="aboutTitle">
+      <div class="wrap story-grid">
+        <div class="curtain" data-curtain>
+          <img class="px" data-photo data-parallax src="images/our-story.jpg" alt="Cals Boutique owner engraving a tumbler at the studio table">
+          <div class="curtain-panel" aria-hidden="true"></div>
+        </div>
+
+        <div class="story-copy">
+          <p class="eyebrow eyebrow-dark" data-reveal>Our Story</p>
+          <h2 class="h2" id="aboutTitle" data-reveal>About <em>Cals Boutique</em></h2>
+          <p class="story-lede" data-reveal>Cals Boutique began with a simple belief: the most meaningful gifts are the ones that feel uniquely yours. From our small studio, we combine modern precision tools with old-fashioned personalized care to turn everyday items into treasured keepsakes.</p>
+
+          <ul class="features" data-reveal-stagger>
+            <li class="feature">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3.3M12 18.2v3.3M2.5 12h3.3M18.2 12h3.3"/></svg>
+              </span>
+              <div>
+                <h3>Precision Laser Engraving</h3>
+                <p>Crisp, permanent etching on stainless steel tumblers, faux leather keychains, and wooden keepsakes that will never peel or fade.</p>
+              </div>
+            </li>
+            <li class="feature">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 3.2c3.6 4.6 5.6 7.7 5.6 10.6a5.6 5.6 0 0 1-11.2 0c0-2.9 2-6 5.6-10.6z"/></svg>
+              </span>
+              <div>
+                <h3>Vibrant UV &amp; DTF Printing</h3>
+                <p>Rich, full-color finishes on ceramic mugs, acrylic keychains, fridge magnets, and cozy graphic hoodies designed for daily love.</p>
+              </div>
+            </li>
+            <li class="feature">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 20s-7.2-4.3-7.2-9.6A4 4 0 0 1 12 8a4 4 0 0 1 7.2 2.4C19.2 15.7 12 20 12 20z"/></svg>
+              </span>
+              <div>
+                <h3>Small-Business Care</h3>
+                <p>Every single piece is quality-checked by hand, tissue-wrapped, and packed safely so it arrives ready to gift straight out of the box.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ 6. FOOTER ============ -->
+  <footer class="site-footer" id="contact">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand" aria-label="Cals Boutique, back to top">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 19 5c0 9-5 14-14 14z"/><path d="M5 19l8-8"/></svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Cals Boutique</span>
+              <span class="brand-sub">Custom Gifts &amp; Crafts</span>
+            </span>
+          </a>
+          <p>Handcrafted custom merchandise and personalized gifts made with heart in every detail.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#custom">Custom Orders</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Studio Hours</h3>
+          <ul class="footer-hours">
+            <li><span>Mon–Fri</span><span>9:00 AM – 6:00 PM</span></li>
+            <li><span>Saturday</span><span>10:00 AM – 4:00 PM</span></li>
+            <li><span>Sunday</span><span>Closed (Crafting!)</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contact</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@calsboutique.com">hello@calsboutique.com</a></li>
+            <li><a href="tel:+18609977464">860-997-7464</a></li>
+            <li><a href="https://www.instagram.com/calsboutique" target="_blank" rel="noopener">@calsboutique</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Cals Boutique. All rights reserved.</p>
+        <p>Handcrafted with warmth &amp; care.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ PRODUCT DETAILS POPUP ============ -->
+  <dialog class="modal" id="detailDialog" aria-labelledby="detailTitle">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="Close details">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg>
+    </button>
+    <div class="modal-grid">
+      <div class="modal-media media" id="detailMedia"></div>
+      <div class="modal-body">
+        <p class="eyebrow" id="detailCat"></p>
+        <h3 class="modal-title" id="detailTitle"></h3>
+        <p class="modal-price" id="detailPrice"></p>
+        <p class="modal-desc" id="detailDesc"></p>
+        <ul class="modal-notes">
+          <li>Made to order in our studio</li>
+          <li>Add your names, colors, or theme and we'll email a digital proof before crafting</li>
+        </ul>
+        <div class="modal-actions">
+          <button class="btn btn-solid magnetic" id="detailAdd" type="button" data-add="">Add to Cart</button>
+          <button class="btn btn-ghost" type="button" data-close-dialog>Keep Browsing</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ============ CART DRAWER ============ -->
+  <dialog class="drawer" id="cartDialog" aria-labelledby="cartTitle">
+    <div class="drawer-head">
+      <h2 class="drawer-title" id="cartTitle">Your Cart</h2>
+      <span class="drawer-count" id="drawerCount"></span>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close cart">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg>
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <ul class="cart-list" id="cartList"></ul>
+      <div class="cart-empty" id="cartEmpty">
+        <p>Your cart is empty for now.</p>
+        <a class="btn btn-ghost btn-sm" href="#shop" data-close-dialog>Browse the shop</a>
+      </div>
+    </div>
+
+    <div class="drawer-foot">
+      <p class="ship-note" id="shipNote"></p>
+      <div class="subtotal"><span>Subtotal</span><span id="cartSubtotal">$0</span></div>
+      <button class="btn btn-solid btn-block" id="checkoutBtn" type="button" disabled>Checkout by Email</button>
+      <p class="form-note">Checkout opens an email to hello@calsboutique.com with your order filled in. We reply to confirm payment and shipping.</p>
+    </div>
+  </dialog>
+
+  <!-- Ribbon-bow cursor (fine pointers only; hidden by CSS on touch) -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor-bow">
+      <svg viewBox="0 0 30 30" aria-hidden="true">
+        <path d="M15 15C8 4 1 9 4 15C1 21 8 26 15 15Z" fill="#C77D65" stroke="#F7EFE4" stroke-width="0.8"/>
+        <path d="M15 15C22 4 29 9 26 15C29 21 22 26 15 15Z" fill="#C77D65" stroke="#F7EFE4" stroke-width="0.8"/>
+        <path d="M15 15L11 27M15 15L19 27" stroke="#F7EFE4" stroke-width="1.2" stroke-linecap="round"/>
+        <circle cx="15" cy="15" r="2.4" fill="#F7EFE4"/>
+      </svg>
+    </div>
+    <div class="cursor-view">View</div>
+  </div>
+
+  <!-- GSAP + ScrollTrigger (CDN, no build step) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script>if (window.gsap) gsap.globalTimeline.timeScale(1.8);</script>
+  <script src="products.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="config.js"></script>
+  <script src="cms.js"></script>
+</body>
+</html>
